@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>損切りサバイバル</title>
+<meta name="description" content="落ちてくる陰線を避け、利確の玉を拾う1分のゲーム。欲張ると暴落で消え、放っておくと含み損が膨らむ。">
+<meta name="theme-color" content="#1f6feb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="損切り">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="../common/base.css?v=__V__">
+<link rel="stylesheet" href="css/songiri.css?v=__V__">
+</head>
+<body>
+<main id="game">
+  <div id="hud"><span>確定した資金 <b id="cash"></b></span><span>残り <b id="time"></b> 秒</span><button id="sound"></button></div>
+  <canvas id="stage" aria-label="ゲームの画面"></canvas>
+  <button id="settle" disabled>決済</button>
+
+  <div id="intro" class="overlay"><div class="sheet">
+    <h1>損切りサバイバル</h1>
+    <p>資金100万円で、1分の相場を生き残れ。</p>
+    <ul>
+      <li data-mark="👆">画面を左右になぞって動く（PCはマウスか ← →）</li>
+      <li data-mark="🟡">金の玉を取ると含み益が増える。<b>決済せずに取り続けるほど、1つの価値が上がる</b></li>
+      <li data-mark="🟦">青い陰線に当たると値下がり。<b>含み損は、放っておくと膨らむ</b></li>
+      <li data-mark="⚡">速報が出たら、暴落か急騰。暴落なら含み益はほぼ消える</li>
+      <li data-mark="✂️">下のボタンで利確・損切り（PCはスペース）。押すまでは自分のお金にならない</li>
+    </ul>
+    <button id="start" class="primary">はじめる</button>
+    <p class="muted" id="i-best"></p>
+    <p class="muted"><a href="../">ほかのゲーム</a></p>
+  </div></div>
+
+  <div id="pause" class="overlay" hidden><div class="sheet"><h2>一時停止中</h2><button id="resume" class="primary">つづける</button></div></div>
+
+  <div id="result" class="overlay" hidden><div class="sheet">
+    <p class="muted" id="r-when"></p>
+    <h2 id="r-title"></h2>
+    <div class="profit"><span id="r-profit"></span></div>
+    <p id="r-comment"></p>
+    <p class="muted" id="r-best"></p>
+    <dl id="r-stats"></dl>
+    <button id="again" class="primary">もう一度</button>
+    <div class="row"><button id="share">結果を共有</button></div>
+    <p class="muted"><a href="../">ほかのゲーム</a></p>
+  </div></div>
+</main>
+<script type="module" src="js/app.js?v=__V__"></script>
+</body>
+</html>

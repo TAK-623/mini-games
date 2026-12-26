@@ -1,0 +1,26 @@
+/* 全ページ共通の色と部品 */
+:root {
+  --bg: #f4f6f8; --card: #ffffff; --fg: #1f2328; --muted: #656d76; --line: #d0d7de; --accent: #1f6feb;
+  --up: #d63a3a; --down: #2563c9; --gold: #e0a100;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117; --card: #161b22; --fg: #e6edf3; --muted: #8d96a0; --line: #30363d; --accent: #4493f8;
+    --up: #ff6b6b; --down: #6ea8ff; --gold: #f2c037;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+  color: var(--fg); background: var(--bg); line-height: 1.6;
+}
+a { color: var(--accent); }
+[hidden] { display: none !important; }
+button { font: inherit; color: var(--fg); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 16px; cursor: pointer; touch-action: manipulation; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.muted { color: var(--muted); font-size: 13px; }
+#toast {
+  position: fixed; top: calc(12px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); z-index: 20;
+  background: #1f2328; color: #fff; padding: 8px 14px; border-radius: 8px; font-size: 14px; white-space: nowrap;
+}
