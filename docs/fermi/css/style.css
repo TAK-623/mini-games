@@ -1,0 +1,13 @@
+/* 桁あてフェルミ */
+.wide { width: 100%; margin: 6px 0; padding: 14px; }
+.head { align-items: center; }
+.head button { flex: 0 0 auto; padding: 6px 12px; }
+.scale { position: relative; display: flex; justify-content: space-between; color: var(--muted); font-size: 12px; height: 18px; }
+.scale span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.scale span:nth-child(1) { left: 2%; } .scale span:nth-child(2) { left: 29%; } .scale span:nth-child(3) { left: 57%; } .scale span:nth-child(4) { left: 81%; } .scale span:nth-child(5) { left: auto; right: 0; transform: none; }
+.fine button { padding: 8px 2px; font-size: 13px; }
+.axis { position: relative; height: 10px; margin: 16px 8px; border-radius: 5px; background: var(--line); }
+.axis i { position: absolute; top: -5px; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; border: 3px solid var(--card); }
+.axis .truth { background: var(--up); } .axis .mine { background: var(--down); width: 14px; height: 14px; top: -2px; margin-left: -7px; }
+.t { color: var(--up); } .m { color: var(--down); }
+.points { color: var(--accent); }

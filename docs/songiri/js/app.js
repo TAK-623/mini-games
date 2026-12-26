@@ -326,6 +326,8 @@ const toStageX = (e) => {
 let drag = null; // { id, offset }。指を置いた場所ではなく、動かした分だけ動く（指で自分が隠れないように）
 canvas.addEventListener("pointerdown", (e) => {
   if (!running) return;
+  // マウスは動かすだけで自分が動くので、クリックは決済に使う（ボタンまで動かすと、自分もずれてしまうため）
+  if (e.pointerType === "mouse") { if (e.button === 0) doSettle(); return; }
   drag = { id: e.pointerId, offset: game.x - toStageX(e) };
   target = game.x;
   canvas.setPointerCapture(e.pointerId);

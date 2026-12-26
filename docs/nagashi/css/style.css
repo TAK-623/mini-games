@@ -1,0 +1,12 @@
+/* 流し撮りチャレンジ */
+.go { width: 100%; margin-top: 12px; padding: 14px; }
+.shutters { gap: 6px; } .shutters button { padding: 10px 2px; font-size: 14px; }
+.trains { display: grid; gap: 8px; }
+.trains button { display: grid; grid-template-columns: 1fr auto; text-align: left; }
+.trains small { grid-column: 1 / -1; color: var(--muted); }
+.score { display: grid; grid-template-columns: 7.5em 1fr 3.4em; gap: 8px; align-items: center; font-size: 14px; }
+.score div { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; } .score i { display: block; height: 100%; background: var(--accent); }
+.score b { text-align: right; }
+.medal { display: inline-block; width: 34px; height: 34px; line-height: 34px; text-align: center; border-radius: 50%; font-size: 17px; color: #222; vertical-align: 3px; }
+.m金 { background: #ffd34d; } .m銀 { background: #cfd6de; } .m銅 { background: #dc9a66; }
+.album { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; } .album canvas { border-radius: 6px; cursor: pointer; touch-action: manipulation; }

@@ -1,0 +1,9 @@
+/* ダイヤの司令室 */
+.levels { display: grid; gap: 8px; }
+.levels button { display: grid; grid-template-columns: 1fr auto; text-align: left; } .levels small { color: var(--muted); }
+.stars { color: var(--gold); letter-spacing: 2px; }
+.head { align-items: center; } .head button { flex: 0 0 auto; padding: 6px 10px; font-size: 14px; }
+#line { border: 1px solid var(--line); touch-action: auto; } #diagram, #result { touch-action: auto; }
+.train { display: grid; grid-template-columns: 8px 1fr auto; gap: 10px; align-items: center; min-height: 60px; padding: 6px 10px; margin: 6px 0; background: var(--card); border: 1px solid var(--line); border-radius: 10px; line-height: 1.4; }
+.train i { width: 8px; height: 36px; border-radius: 4px; } .train small { color: var(--muted); }
+.train button { background: var(--accent); color: #fff; border-color: var(--accent); }

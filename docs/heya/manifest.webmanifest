@@ -1,0 +1,16 @@
+{
+  "name": "まちがい探しの部屋",
+  "short_name": "部屋",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2b2f45",
+  "theme_color": "#2b2f45",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

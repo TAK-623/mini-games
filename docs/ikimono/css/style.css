@@ -1,0 +1,8 @@
+/* 生き物の設計図 */
+.wide { width: 100%; padding: 14px; }
+.head { align-items: center; } .head button { flex: 0 0 auto; padding: 6px 12px; } #count { text-align: right; }
+.parts label { margin: 10px 0 0; } .parts output { font-weight: 700; color: var(--accent); margin-left: 6px; } .parts small { display: block; color: var(--muted); font-size: 12px; } .parts input { height: 28px; }
+.eras { display: flex; gap: 4px; margin-bottom: 8px; } .eras i { flex: 1; height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--accent) var(--p, 0%), var(--line) var(--p, 0%)); }
+.speeds button { padding: 8px; } #one { min-height: 42px; }
+.table { display: grid; grid-template-columns: 1fr auto auto auto; gap: 2px 14px; margin: 10px 0; }
+#tree, #view, #before { touch-action: auto; }

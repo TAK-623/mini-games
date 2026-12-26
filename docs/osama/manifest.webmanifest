@@ -1,0 +1,16 @@
+{
+  "name": "もしもの王様",
+  "short_name": "王様",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#5b2a4e",
+  "theme_color": "#5b2a4e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

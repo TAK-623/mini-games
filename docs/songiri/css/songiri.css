@@ -8,7 +8,7 @@ body { height: 100dvh; overflow: hidden; overscroll-behavior: none; user-select:
 #hud { display: flex; align-items: center; justify-content: space-between; font-size: 13px; color: var(--muted); }
 #hud b { font-size: 18px; color: var(--fg); font-variant-numeric: tabular-nums; }
 #sound { padding: 4px 10px; }
-#stage { width: 100%; aspect-ratio: 360 / 520; border: 1px solid var(--line); border-radius: 12px; touch-action: none; cursor: none; }
+#stage { width: 100%; aspect-ratio: 360 / 520; border: 1px solid var(--line); border-radius: 12px; touch-action: none; cursor: pointer; }
 #settle { height: 62px; flex: none; font-size: 20px; font-weight: 700; border-radius: 14px; touch-action: none; }
 #settle.take { background: #c93434; border-color: #c93434; color: #fff; }
 #settle.cut { background: #2459b3; border-color: #2459b3; color: #fff; }

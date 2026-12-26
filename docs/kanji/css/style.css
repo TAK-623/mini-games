@@ -1,0 +1,14 @@
+/* 漢字の部品工場 */
+.wide { width: 100%; padding: 14px; }
+.status { display: flex; align-items: center; gap: 8px; font-size: 13px; } #score { font-size: 26px; }
+.timer { flex: 1; height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; } .timer i { display: block; height: 100%; background: var(--gold); }
+#order { margin: 8px 0; padding: 8px 12px; background: var(--card); border: 1px dashed var(--up); border-radius: 10px; } #order b { font-size: 24px; color: var(--up); }
+#said { min-height: 28px; margin: 4px 0; font-size: 14px; } #said b:first-child { font-size: 22px; } .plus { color: var(--up); }
+#belt { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; padding: 8px; border-radius: 12px; background: repeating-linear-gradient(90deg, #6b7079 0 18px, #5d626b 18px 36px); }
+#belt.full { box-shadow: 0 0 0 3px var(--up); }
+#belt > *, #bench > button, #bench > span { aspect-ratio: 1; padding: 0; display: grid; place-items: center; font-size: 27px; border-radius: 8px; font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; font-weight: 600; }
+#belt span { background: #0002; } #belt button { background: #fdf6e3; color: #222; border-color: #d8c9a4; } #belt .hot { background: #ffe1d6; border-color: #d63a3a; }
+#bench { display: flex; justify-content: center; align-items: center; gap: 6px; margin: 14px 0 8px; } #bench > button, #bench > span { width: 66px; font-size: 34px; } #bench span { border: 2px dashed var(--line); } #bench em { font-style: normal; color: var(--muted); }
+#ship { min-height: 62px; display: flex; gap: 8px; } #ship > * { flex: 1; text-align: center; } #ship b { font-size: 28px; margin-right: 8px; vertical-align: -3px; }
+.book { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 4px; margin-top: 8px; } .book > * { padding: 4px 0; text-align: center; font-size: 20px; } .book span { color: var(--line); }
+.huge { font-size: 96px; text-align: center; margin: 0; line-height: 1.2; font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; } .made { font-size: 22px; letter-spacing: 2px; }

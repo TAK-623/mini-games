@@ -1,0 +1,16 @@
+{
+  "name": "ダイヤの司令室",
+  "short_name": "ダイヤ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#22313f",
+  "theme_color": "#22313f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

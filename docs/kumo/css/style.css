@@ -1,0 +1,5 @@
+/* 雲をつくる人 */
+#order .card p { margin: 2px 0; } .goal { color: var(--accent); }
+.hold { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 14px; } .hold div { flex: 1; height: 12px; border-radius: 6px; background: var(--line); overflow: hidden; } .hold i { display: block; height: 100%; background: var(--gold); }
+.slide { display: grid; grid-template-columns: 3.6em 1fr 3.6em; align-items: center; font-size: 12px; color: var(--muted); } .slide span:last-child { text-align: right; }
+#panel label { margin: 4px 0; font-size: 14px; } #now { min-height: 20px; margin: 6px 0; }

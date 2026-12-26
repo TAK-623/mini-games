@@ -1,0 +1,3 @@
+/* 雪国の除雪車 */
+.head { margin: 4px 0 8px; }
+.fuel { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 14px; } .fuel div { flex: 1; height: 10px; border-radius: 5px; background: var(--line); overflow: hidden; } .fuel i { display: block; height: 100%; background: var(--gold); transition: width .2s; }

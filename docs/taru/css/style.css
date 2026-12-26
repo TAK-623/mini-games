@@ -1,0 +1,12 @@
+/* 樽の番人 */
+.status { display: flex; gap: 8px; } .status div { flex: 1; text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 6px; } .status b { font-size: 22px; } .status span { font-size: 12px; color: var(--muted); margin-left: 3px; }
+#news { min-height: 1.6em; margin: 10px 2px; }
+.cellar { display: grid; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); gap: 8px; }
+.cask { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 8px; }
+.cask svg { width: 74px; display: block; margin: 0 auto 4px; } .cask span, .cask small { display: block; font-size: 12px; color: var(--muted); }
+.face { border: 0; background: none; padding: 0 0 6px; flex: 1; } .cask > button:not(.face) { padding: 6px; }
+.note { font-size: 13px; margin: 8px 2px 0; line-height: 1.5; }
+.empty { min-height: 150px; border-style: dashed; color: var(--muted); }
+.option { display: grid; grid-template-columns: 1fr auto; width: 100%; text-align: left; margin: 6px 0; } .option small { grid-column: 1/-1; color: var(--muted); }
+.label { display: block; margin: 10px 0; padding: 10px 14px; border-radius: 6px; background: #fbf4e2; color: #33261a; border: 1px solid #cdb88a; border-left: 10px solid var(--c); font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; }
+.label b { font-size: 20px; display: block; } .label span, .label small { display: block; font-size: 13px; }

@@ -1,0 +1,5 @@
+/* まちがい探しの部屋 */
+.wide { width: 100%; padding: 14px; margin: 6px 0; }
+.head { align-items: center; } .head button { flex: 0 0 auto; padding: 6px 12px; font-size: 14px; } .head span { color: var(--up); letter-spacing: 3px; }
+.timer { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; } .timer i { display: block; height: 100%; width: 100%; background: var(--accent); }
+.diary { border-left: 3px solid var(--line); padding-left: 10px; font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; }
